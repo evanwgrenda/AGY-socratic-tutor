@@ -1,0 +1,13 @@
+{
+  "name": "AGY-socratic-tutor",
+  "displayName": "AGY-socratic-tutor",
+  "version": "1.0.0",
+  "description": "Structured Socratic tutoring plugin for mastering any technical, academic, or practical topic — featuring strict one-question-at-a-time coaching, diagnostic placement, persistent SM-2 spaced repetition and anti-inflation level tracking, live Artifact skill maps, and interactive visualizers.",
+  "author": "evanwgrenda",
+  "repository": "https://github.com/evanwgrenda/AGY-socratic-tutor",
+  "suggestedPrompts": [
+    "Teach me Rust ownership and lifetimes — start with a quick diagnostic",
+    "Quiz me on distributed consensus (Raft and Paxos) to find my weak spots",
+    "Help me master SQL query optimization and indexing"
+  ]
+}
